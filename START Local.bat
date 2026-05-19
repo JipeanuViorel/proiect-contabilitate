@@ -2,7 +2,7 @@
 title Proiect Contabilitate si Facturare (Local)
 echo ========================================================
 echo   Pornire SERVER LOCAL - Proiect Contabilitate
-echo   Pentru: Jipeanu Viorel (Anul 2, Informatica)
+echo   Jipeanu Viorel (Anul 2, Informatica)
 echo ========================================================
 echo.
 echo Serverul se porneste...
