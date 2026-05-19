@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Proiect Contabilitate și Facturare
 
-## Getting Started
+Acesta este proiectul de practică dezvoltat de Jipeanu Viorel, student în anul 2, Facultatea de Informatică, Universitatea Danubius Galați.
 
-First, run the development server:
+## Tehnologii Folosite
+- **Frontend & Backend**: Next.js (React) - Framework full-stack modern.
+- **Bază de Date**: SQLite (gestionată prin Prisma ORM). Nu necesită instalare pe server, este conținută direct în fișierul `dev.db`.
+- **Design**: CSS Vanilla (design modern, glassmorphism, mod întunecat parțial automat).
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Cum puteți rula aplicația local
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. Asigurați-vă că aveți instalat **Node.js** pe sistemul dumneavoastră.
+2. Din acest folder, rulați pur și simplu fișierul **`START Local.bat`** cu dublu-click.
+3. Se va deschide automat o consolă, urmată de o fereastră din browser către adresa: `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Funcționalități Implementate
+- **Dashboard**: Afișare total încasări, număr clienți, număr facturi.
+- **Gestiune Clienți**: Creare și ștergere clienți.
+- **Gestiune Produse**: Catalog de produse și servicii.
+- **Facturare**:
+  - Selectare client.
+  - Adăugare multiplă de rânduri de produse, calcul automat de TVA și prețuri.
+  - Emitere factură.
+  - Vizualizare și **Printare Factură** (optimizat pentru a ascunde meniul la exportul în PDF sau listare).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Structura Proiectului
+- `src/app` - paginile principale ale aplicației (routing).
+- `src/components` - componente reutilizabile de React (ex: formularele dinamice).
+- `src/lib/prisma.ts` - instanțierea conexiunii la baza de date.
+- `prisma/schema.prisma` - definiția tabelelor (Clienți, Produse, Facturi).
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Vă mulțumesc pentru îndrumare, sper că am înțeles și am ales corect tema proiectului!

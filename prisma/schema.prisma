@@ -1,0 +1,66 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Client {
+  id                  String    @id @default(uuid())
+  nume                String
+  cui                 String?
+  registruComertului  String?
+  adresa              String?
+  banca               String?
+  iban                String?
+  email               String?
+  telefon             String?
+  creatLa             DateTime  @default(now())
+  actualizatLa        DateTime  @updatedAt
+  facturi             Factura[]
+}
+
+model Produs {
+  id            String         @id @default(uuid())
+  nume          String
+  descriere     String?
+  pret          Float
+  cotaTva       Float          @default(19) // 19%, 9%, 5%, etc.
+  unitateMasura String         @default("buc")
+  creatLa       DateTime       @default(now())
+  actualizatLa  DateTime       @updatedAt
+  liniiFactura  LinieFactura[]
+}
+
+model Factura {
+  id            String         @id @default(uuid())
+  serie         String
+  numar         String
+  data          DateTime       @default(now())
+  scadenta      DateTime?
+  client        Client         @relation(fields: [clientId], references: [id])
+  clientId      String
+  totalFaraTva  Float
+  totalTva      Float
+  totalGeneral  Float
+  status        String         @default("NEPLATITA") // NEPLATITA, PLATITA, ANULATA
+  creatLa       DateTime       @default(now())
+  actualizatLa  DateTime       @updatedAt
+  linii         LinieFactura[]
+}
+
+model LinieFactura {
+  id            String   @id @default(uuid())
+  factura       Factura  @relation(fields: [facturaId], references: [id], onDelete: Cascade)
+  facturaId     String
+  produs        Produs   @relation(fields: [produsId], references: [id])
+  produsId      String
+  numeProdus    String   // Salvam numele in caz ca se sterge/modifica produsul din catalog
+  cantitate     Float
+  pretUnitar    Float
+  cotaTva       Float
+  totalFaraTva  Float
+  totalTva      Float
+}
