@@ -1,6 +1,6 @@
 # Proiect Contabilitate și Facturare
 
-Acesta este proiectul de practică dezvoltat de Jipeanu Viorel, student în anul 2, Facultatea de Informatică, Universitatea Danubius Galați.
+Acesta este proiect de practică dezvoltat de Jipeanu Viorel, student în anul 2, Facultatea de Informatică, Universitatea Danubius Galați.
 
 ## Tehnologii Folosite
 - **Frontend & Backend**: Next.js (React) - Framework full-stack modern.
