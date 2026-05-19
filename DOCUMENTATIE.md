@@ -2,7 +2,7 @@
 
 **Student:** Jipeanu Viorel
 **Facultatea:** Media Design și Tehnologie, Informatică, Anul 2
-**Universitatea:** Danubius Galați
+**Universitatea** Danubius Galați
 
 ## 1. Descrierea Proiectului
 Acest proiect constă într-o aplicație web de contabilitate primară și facturare. Scopul este de a oferi un instrument util și digitalizat pentru o firmă de dimensiuni mici spre medii (IMM) care dorește să emită facturi, să-și administreze catalogul de clienți și să vizualizeze statistici generale.
