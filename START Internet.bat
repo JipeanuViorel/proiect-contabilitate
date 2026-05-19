@@ -11,7 +11,7 @@ echo.
 echo 2. Se creeaza legatura directa catre Internet...
 echo Te rugam sa astepti cateva secunde.
 echo.
-echo IMPORTANT: Cauta mai jos in textul care apare un link care
+echo IMPORTANT: Cautati mai jos in textul care apare un link care
 echo se termina in ".trycloudflare.com" (ex: https://nume.trycloudflare.com)
 echo. 
 echo Nu va mai cere nicio confirmare sau parola!
