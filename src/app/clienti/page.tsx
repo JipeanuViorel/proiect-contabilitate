@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic"
+
 import prisma from "@/lib/prisma"
 import ClientForm from "@/components/ClientForm"
 import { deleteClient } from "./actions"
